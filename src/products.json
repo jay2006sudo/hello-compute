@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop",
+    "description": "A high-performance laptop for all your business needs.",
+    "price": 1200
+  },
+  {
+    "id": 2,
+    "name": "Smartphone",
+    "description": "The latest smartphone with a stunning camera.",
+    "price": 800
+  },
+  {
+    "id": 3,
+    "name": "Wireless Headphones",
+    "description": "Noise-cancelling headphones for an immersive audio experience.",
+    "price": 250
+  },
+  {
+    "id": 4,
+    "name": "Coffee Maker",
+    "description": "Brews the perfect cup of coffee to kickstart your day.",
+    "price": 100
+  }
+]
